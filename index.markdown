@@ -40,15 +40,19 @@ To receive an encrypted response, send me your public key.
 ## Fun Stuff
 
 I am currently reading
-_The Black Company_ by Glen Cook,
-I recently finished reading
-_Dune Messiah_ by Frank Herbert.
+_Things Fall Apart_ by Chinua Achebe.
+I (not so) recently finished reading
+_The Black Company_ by Glen Cook.
 
-I recently watched _Cape Fear (1991)_. I am also
-watching _How to Get to Heaven from Belfast_ and _Twin Peaks_.
+I recently watched _Dune: Part Three_. I am also
+watching _Nathan For You_ and _Dimension 20: The Unsleeping City_.
 
-<!--I started playing _Doom_ (2016) again.-->
-I have been playing a lot of _NetHack_. I keep dying in the Gnomish Mines.
+I recently started playing _Magic: The Gathering_.
+I have also been playing a lot of _Red Dead Redemption 2_.
+
+I did the web design for [SISSA Inkwell](https://sissainkwell.github.io/) --- a
+community publication created by and for members of SISSA. I also served as an
+editor for the first issue of the magazine.
 
 I helped produce [NiSERCast](https://nisercast.gitlab.io) --- a science
 communication podcast based on conversations between professors and
